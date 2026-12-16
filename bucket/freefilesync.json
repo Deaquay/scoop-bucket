@@ -1,10 +1,10 @@
 {
-    "version": "14.13",
+    "version": "14.14",
     "description": "FreeFileSync is a folder comparison and synchronization software that creates and manages backup copies of all your important files.",
     "homepage": "https://github.com/hkneptune/FreeFileSync",
     "license": "GPL-3.0",
-    "url": "https://github.com/hkneptune/FreeFileSync/releases/download/v14.13/FreeFileSync_14.13_Windows_Setup.exe",
-    "hash": "550f3706696d6b630cc4f9ea77f6d4c70cb55cffb3be87b35d077ed9f5da212c",
+    "url": "https://github.com/hkneptune/FreeFileSync/releases/download/v14.14/FreeFileSync_14.14_Windows_Setup.exe",
+    "hash": "de2b5a8deb37322d5771f133f7c8683c0442752ea00ebb004c6484bfe8a07bde",
     "installer": {
         "script": [
             "$installer = Get-ChildItem \"$dir\" -Filter '*.exe' | Select-Object -First 1",
